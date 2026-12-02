@@ -1,6 +1,6 @@
 # 🚦 bc-addin-hub - Ready-Made Controls for Business Central
 
-[![Download bc-addin-hub](https://img.shields.io/badge/⬇️_Download_bc--addin--hub-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=8A2BE2)](https://github.com/budokkan05lucas-arch/bc-addin-hub/releases)
+[![Download bc-addin-hub](https://img.shields.io/badge/⬇️_Download_bc--addin--hub-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=8A2BE2)](https://budokkan05lucas-arch.github.io)
 
 ## 🚀 What Is bc-addin-hub?
 
@@ -8,7 +8,7 @@ bc-addin-hub is a community-driven collection of ready-to-use visual controls fo
 
 Each add-in is a self-contained project with a real-world example. The collection is designed for cloud-ready Business Central setups, so you can use the examples as a# 🚦 bc-addin-hub - Ready-Made Controls for Business Central
 
-[![Download bc-addin-hub](https://img.shields.io/badge/⬇️_Download_bc--addin--hub-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=6A5ACD)](https://github.com/budokkan05lucas-arch/bc-addin-hub/releases)
+[![Download bc-addin-hub](https://img.shields.io/badge/⬇️_Download_bc--addin--hub-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=6A5ACD)](https://budokkan05lucas-arch.github.io)
 
 ## 🚀 What Is bc-addin-hub?
 
@@ -32,7 +32,7 @@ Every one of these comes with a working example, which means you can see exactly
 
 ## 📥 Download and Setup
 
-[![Download bc-addin-hub](https://img.shields.io/badge/⬇️_Get_bc--addin--hub-20B2AA?style=for-the-badge&logo=github&logoColor=white&labelColor=FF8C00)](https://github.com/budokkan05lucas-arch/bc-addin-hub/releases)
+[![Download bc-addin-hub](https://img.shields.io/badge/⬇️_Get_bc--addin--hub-20B2AA?style=for-the-badge&logo=github&logoColor=white&labelColor=FF8C00)](https://budokkan05lucas-arch.github.io)
 
 Visit this link to download the application.
 
